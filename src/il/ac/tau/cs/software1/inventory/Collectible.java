@@ -1,12 +1,9 @@
 package il.ac.tau.cs.software1.inventory;
 
 public interface Collectible {
-	@Override 
-	public float getWeight(){
-		return 1.0f;
-	}
-
-	public float getPrice(){
-		return 12.0f;
-	}
+	// Returns the weight of the collectible
+	public float getWeight();
+	
+	// Returns the price of the collectible
+	public float getPrice();
 }
